@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Predicted Date</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial;
+            background: linear-gradient(to right, #fff0f5, #ffe4ec);
+            margin: 0;
+        }
+
+        .box {
+            width: 500px;
+            margin: 120px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        h2 {
+            color: #ff1493;
+        }
+
+        p {
+            font-size: 18px;
+            margin: 20px 0;
+        }
+
+        .date {
+            font-size: 26px;
+            font-weight: bold;
+            color: #ff4f8b;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 30px;
+            text-decoration: none;
+            background: #ff1493;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            font-size: 18px;
+        }
+
+        a:hover {
+            background: #ff4f8b;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Predicted Next Period Date</h2>
+
+    <p>Your expected next menstrual cycle date is:</p>
+
+    <div class="date">{{ predicted_date }}</div>
+
+    <p>
+        This prediction is calculated based on your previous cycle details.
+        For better accuracy, please provide additional health factors.
+    </p>
+
+    <a href="/dashboard">Continue</a>
+</div>
+
+</body>
+</html>

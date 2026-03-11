@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Health Factors</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            background:#fff0f5;
+            margin:0;
+        }
+
+        .container{
+            width:50%;
+            margin:60px auto;
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color:#ff1493;
+        }
+
+        label{
+            font-weight:bold;
+        }
+
+        input,select{
+            width:100%;
+            padding:10px;
+            margin:10px 0 20px 0;
+        }
+
+        button{
+            width:100%;
+            padding:12px;
+            background:#ff1493;
+            color:white;
+            border:none;
+            font-size:16px;
+            border-radius:5px;
+        }
+
+        button:hover{
+            background:#ff69b4;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Enter Health Factors</h2>
+
+<p>
+Menstrual cycle regularity depends on several lifestyle factors such as
+sleep, stress, BMI and diet. These details help the system analyse
+your menstrual health and provide better predictions.
+</p>
+
+<hr>
+
+<form method="POST" action="/factors">
+
+<label>Age</label>
+<input type="number" name="age" required>
+
+<label>BMI</label>
+<input type="number" step="0.1" name="bmi" required>
+
+<label>Stress Level (1 Low - 5 High)</label>
+<input type="number" min="1" max="5" name="stress" required>
+
+<label>Average Sleep Hours</label>
+<input type="number" name="sleep" required>
+
+<label>Diet Quality</label>
+<select name="diet">
+
+<option>Good</option>
+<option>Average</option>
+<option>Poor</option>
+
+</select>
+
+<button type="submit">Submit Factors</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

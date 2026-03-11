@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width.initial-scale=1.0">
+    <title>Menstrual Health Tracker</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(to right, #fff0f5, #ffe4ec);
+            color: #333;
+        }
+
+        header {
+            background: #ff4f8b;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 38px;
+        }
+
+        header p {
+            font-size: 18px;
+            margin-top: 8px;
+        }
+
+        .container {
+            width: 85%;
+            margin: auto;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .intro {
+            font-size: 20px;
+            line-height: 1.7;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .features {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 50px;
+        }
+
+        .card {
+            background: white;
+            width: 280px;
+            padding: 25px;
+            margin: 15px;
+            border-radius: 15px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: #ff1493;
+        }
+
+        .buttons {
+            margin-top: 50px;
+        }
+
+
+        .buttons a {
+            text-decoration: none;
+            background: #ff1493;
+            color: white;
+            padding: 15px 35px;
+            border-radius: 30px;
+            font-size: 18px;
+            margin: 10px;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .card:hover{
+            transform: translateY(-5px);
+            transition: 0.3s;
+        }
+
+        .buttons a:hover {
+            background: #ff4f8b;
+            transform: scale(1.05);
+        }
+
+        footer {
+            background: #ff4f8b;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Menstrual Health Tracker</h1>
+    <p>Predict • Track • Understand Your Cycle</p>
+</header>
+
+<div class="container">
+    <div class="intro">
+        <p>
+            The <strong>Menstrual Health Tracker</strong> is an intelligent web-based system
+            designed to help women monitor their menstrual cycles, predict upcoming periods,
+            and understand how lifestyle factors affect cycle regularity.
+        </p>
+        <p>
+            Using <strong>Machine Learning</strong> and health data, the system provides
+            accurate predictions and meaningful insights to support better menstrual health awareness.
+        </p>
+    </div>
+
+    <div class="features">
+        <div class="card">
+            <h3>📅 Cycle Prediction</h3>
+            <p>
+                Predict the next menstrual cycle date based on previous cycle history
+                and machine learning analysis.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🧠 Health Factors</h3>
+            <p>
+                Analyze the impact of age, BMI, stress levels, sleep patterns,
+                and diet on menstrual regularity.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🤖 Smart ML Model</h3>
+            <p>
+                A trained machine learning model provides personalized predictions
+                using numerical health parameters.
+            </p>
+        </div>
+    </div>
+
+    <div class="buttons">
+        <a  href="/register">Register</a>
+        <a  href="/login">Login</a>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Menstrual Health Tracker </p>
+</footer>
+
+</body>
+</html>

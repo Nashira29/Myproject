@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Health Analysis</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Segoe UI, Arial;
+    background:linear-gradient(to right,#fff0f5,#ffe4ec);
+}
+
+.container{
+    width:620px;
+    margin:80px auto;
+    background:white;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+h2{
+    color:#ff1493;
+    margin-bottom:20px;
+}
+
+.good{
+    background:#e6ffe6;
+    border:2px solid #28a745;
+    padding:25px;
+    border-radius:10px;
+    font-size:22px;
+    color:#28a745;
+    font-weight:bold;
+}
+
+.bad{
+    background:#ffe6e6;
+    border:2px solid #dc3545;
+    padding:25px;
+    border-radius:10px;
+    font-size:22px;
+    color:#dc3545;
+    font-weight:bold;
+}
+
+.info{
+    margin-top:20px;
+    font-size:16px;
+    color:#333;
+    line-height:1.6;
+}
+
+button{
+    margin-top:30px;
+    padding:12px 30px;
+    background:#ff1493;
+    color:white;
+    border:none;
+    border-radius:25px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff4f8b;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Health Analysis Result</h2>
+
+    {% if health == "Good Health" %}
+        <div class="good">
+            Your Health Condition is GOOD ✅
+        <br>
+            Based on your lifestyle factors and ML analysis,
+            your menstrual health appears balanced.
+            Predicted cycle length is stable.
+        </div>
+    {% else %}
+        <div class="bad">
+            Your Health Needs Improvement ⚠️
+        <br>
+            Some lifestyle factors like sleep, stress, BMI or diet
+            may be affecting your menstrual cycle.
+            ML analysis indicates possible irregularity.
+        </div>
+    {% endif %}
+
+    {% if cycle_length %}
+        <div class="info">
+            <strong>Predicted Cycle Length:</strong> {{ cycle_length }} days
+        </div>
+    {% endif %}
+
+    <a href="/suggestions">
+        <button>View Suggestions</button>
+    </a>
+
+</div>
+
+</body>
+</html>

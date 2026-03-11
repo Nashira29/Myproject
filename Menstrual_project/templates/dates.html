@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Enter Cycle Dates</title>
+
+<style>
+
+body{
+margin:0;
+font-family:"Segoe UI",Arial;
+background:#fff0f5;
+}
+
+/* NAVBAR */
+
+.navbar{
+background:#ff4f8b;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.navbar h2{
+color:white;
+margin:0;
+}
+
+.navbar ul{
+list-style:none;
+display:flex;
+margin:0;
+padding:0;
+}
+
+.navbar ul li{
+margin:0 15px;
+}
+
+.navbar ul li a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+
+/* FORM */
+
+.container{
+width:400px;
+margin:80px auto;
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+h2{
+color:#ff1493;
+}
+
+input{
+width:90%;
+padding:10px;
+margin:10px 0;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+button{
+padding:12px 25px;
+background:#ff1493;
+color:white;
+border:none;
+border-radius:20px;
+cursor:pointer;
+font-size:16px;
+}
+
+button:hover{
+background:#ff4f8b;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+<h2>Menstrual Health Tracker</h2>
+
+<ul>
+<li><a href="/dashboard">Home</a></li>
+<li><a href="/dates">Enter Dates</a></li>
+<li><a href="/factors">Health Factors</a></li>
+<li><a href="/health">Health Analysis</a></li>
+<li><a href="/suggestions">Suggestions</a></li>
+<li><a href="/logout">Logout</a></li>
+</ul>
+
+</div>
+
+<!-- FORM -->
+
+<div class="container">
+
+<h2>Enter Previous Cycle Dates</h2>
+
+<form method="POST">
+
+<label>Cycle Start Date</label><br>
+<input type="date" name="start_date" required><br>
+
+<label>Cycle End Date</label><br>
+<input type="date" name="end_date" required><br><br>
+
+<button type="submit">Predict Next Cycle</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

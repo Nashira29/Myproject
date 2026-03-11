@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Health Suggestions</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Segoe UI, Arial;
+    background:linear-gradient(to right,#fff0f5,#ffe4ec);
+}
+
+.container{
+    width:650px;
+    margin:80px auto;
+    background:white;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+h2{
+    color:#ff1493;
+    margin-bottom:20px;
+}
+
+.desc{
+    font-size:16px;
+    color:#333;
+    margin-bottom:25px;
+}
+
+.suggestion{
+    background:#fff5f8;
+    border-left:6px solid #ff1493;
+    padding:18px;
+    margin:12px 0;
+    border-radius:8px;
+    text-align:left;
+    font-size:16px;
+}
+
+button{
+    margin-top:30px;
+    padding:12px 30px;
+    background:#ff1493;
+    color:white;
+    border:none;
+    border-radius:25px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff4f8b;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Personalized Health Suggestions</h2>
+
+    <p class="desc">
+        These suggestions are generated based on your
+        health analysis and machine learning evaluation.
+    </p>
+
+    {% if suggestions %}
+        {% for s in suggestions %}
+            <div class="suggestion">
+                {{ s }}
+            </div>
+        {% endfor %}
+    {% else %}
+        <div class="desc">
+            No suggestions available. Please submit health factors.
+        </div>
+    {% endif %}
+
+    <a href="/dashboard">
+        <button>Back to Dashboard</button>
+    </a>
+
+</div>
+
+</body>
+</html>
